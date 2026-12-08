@@ -1,0 +1,268 @@
+
+/* GENERAL STYLING */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: #fffaf3;
+    color: #333;
+}
+
+/* NAVIGATION BAR */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 8%;
+    background-color: #3b2118;
+    color: white;
+}
+
+.logo {
+    font-size: 25px;
+    font-weight: bold;
+    color: #ffb347;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 25px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #ffb347;
+}
+
+/* HOME SECTION */
+.hero {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 70px 8%;
+    gap: 40px;
+    min-height: 500px;
+}
+
+.hero-content {
+    flex: 1;
+}
+
+.hero-content h1 {
+    font-size: 45px;
+    color: #3b2118;
+    margin-bottom: 20px;
+}
+
+.hero-content p {
+    font-size: 18px;
+    line-height: 1.7;
+    margin-bottom: 30px;
+}
+
+.hero-image {
+    flex: 1;
+}
+
+.hero-image img {
+    width: 100%;
+    max-width: 500px;
+    border-radius: 20px;
+}
+
+.btn {
+    display: inline-block;
+    padding: 14px 28px;
+    background-color: #e87524;
+    color: white;
+    text-decoration: none;
+    border-radius: 8px;
+    font-weight: bold;
+}
+
+.btn:hover {
+    background-color: #bd5416;
+}
+
+/* MENU SECTION */
+#menu {
+    padding: 60px 8%;
+    text-align: center;
+    background-color: #fff1df;
+}
+
+#menu h2,
+#about h2,
+#contact h2 {
+    font-size: 32px;
+    color: #3b2118;
+    margin-bottom: 35px;
+}
+
+.food-container {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+.food-card {
+    background-color: white;
+    width: 280px;
+    padding: 18px;
+    border-radius: 15px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    transition: transform 0.3s;
+}
+
+.food-card:hover {
+    transform: translateY(-8px);
+}
+
+.food-card img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.food-card h3 {
+    margin: 15px 0 10px;
+    color: #3b2118;
+}
+
+.food-card p {
+    margin-bottom: 12px;
+}
+
+.food-card h4 {
+    color: #e87524;
+    font-size: 20px;
+}
+
+/* ABOUT SECTION */
+#about {
+    padding: 60px 10%;
+    text-align: center;
+}
+
+#about p {
+    font-size: 18px;
+    line-height: 1.8;
+    max-width: 750px;
+    margin: auto;
+}
+
+/* CONTACT SECTION */
+#contact {
+    padding: 60px 10%;
+    text-align: center;
+    background-color: #fff1df;
+}
+
+#contact p {
+    margin: 12px;
+}
+
+/* FOOTER */
+footer {
+    background-color: #3b2118;
+    color: white;
+    text-align: center;
+    padding: 22px;
+}
+
+/* MOBILE RESPONSIVENESS */
+@media (max-width: 768px) {
+
+    header {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    nav {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 12px;
+    flex-wrap: nowrap;
+}
+
+nav a {
+    margin: 0;
+    font-size: 14px;
+    white-space: nowrap;
+}
+
+    .hero {
+        flex-direction: column;
+        text-align: center;
+        padding: 45px 6%;
+    }
+
+    .hero-content h1 {
+        font-size: 32px;
+    }
+
+    .hero-image img {
+        width: 100%;
+    }
+
+    .food-card {
+        width: 100%;
+        max-width: 350px;
+    }
+}
+
+/* SPECIAL OFFERS SECTION */
+#offers {
+    padding: 60px 8%;
+    text-align: center;
+    background-color: #fffaf3;
+}
+
+.offer-box {
+    background: linear-gradient(135deg, #e87524, #a83c16);
+    color: white;
+    padding: 45px 20px;
+    border-radius: 20px;
+    max-width: 750px;
+    margin: auto;
+}
+
+.offer-box h3 {
+    font-size: 28px;
+    margin-bottom: 15px;
+}
+
+.offer-box h2 {
+    color: white;
+    font-size: 45px;
+    margin: 20px 0;
+}
+
+.offer-box p {
+    margin-bottom: 15px;
+    font-size: 18px;
+}
+
+.offer-box .btn {
+    background-color: #3b2118;
+    margin-top: 15px;
+}
+nav a {
+    transition: color 0.3s ease;
+}
+
+nav a:hover {
+    color: #ffb347;
+}
